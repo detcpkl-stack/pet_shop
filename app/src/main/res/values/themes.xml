@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.PawfectPetShop" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#1B5E20</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#E65100</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="android:colorBackground">#F6F8F5</item>
+    </style>
+</resources>
